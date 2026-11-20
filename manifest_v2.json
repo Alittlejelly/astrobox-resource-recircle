@@ -8,6 +8,7 @@
       "media/画板 53.png",
       "media/xuanfat2.png",
       "media/画板 132.png",
+      "media/画板 132 副本 2.png",
       "media/xuanfat3.png"
     ],
     "icon": "media/icon.png",
@@ -33,10 +34,14 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "1.1.1",
+      "version": "1.2.0",
       "file_name": "downloads/recircle.crpack",
-      "versionCode": 4,
+      "versionCode": 120,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "1.新增重绘心率动画"
+        },
         {
           "version": "1.1.1",
           "content": "1.新增设置首页列表icon适配"
@@ -48,10 +53,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.1.1",
+      "version": "1.2.0",
       "file_name": "downloads/recircle-xmb11.crpack",
-      "versionCode": 5,
+      "versionCode": 120,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "1.新增重绘心率动画"
+        },
         {
           "version": "1.1.1",
           "content": "1.新增设置首页列表icon适配"
@@ -63,10 +72,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.1.1",
+      "version": "1.2.0",
       "file_name": "downloads/recircle-xmb11.crpack",
-      "versionCode": 5,
+      "versionCode": 120,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "1.新增重绘心率动画"
+        },
         {
           "version": "1.1.1",
           "content": "1.新增设置首页列表icon适配"
