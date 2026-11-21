@@ -34,10 +34,14 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "1.2.0",
+      "version": "1.2.1",
       "file_name": "downloads/recircle.crpack",
-      "versionCode": 120,
+      "versionCode": 121,
       "updatelogs": [
+        {
+          "version": "1.2.1",
+          "content": "新增适配Lyra音乐"
+        },
         {
           "version": "1.2.0",
           "content": "1.新增重绘心率动画"
@@ -53,10 +57,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.2.0",
+      "version": "1.2.1",
       "file_name": "downloads/recircle-xmb11.crpack",
-      "versionCode": 120,
+      "versionCode": 121,
       "updatelogs": [
+        {
+          "version": "1.2.1",
+          "content": "新增适配更多第三方rpk图标"
+        },
         {
           "version": "1.2.0",
           "content": "1.新增重绘心率动画"
@@ -72,10 +80,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.2.0",
+      "version": "1.2.1",
       "file_name": "downloads/recircle-xmb11.crpack",
-      "versionCode": 120,
+      "versionCode": 121,
       "updatelogs": [
+        {
+          "version": "1.2.1",
+          "content": "新增适配更多第三方rpk图标"
+        },
         {
           "version": "1.2.0",
           "content": "1.新增重绘心率动画"
