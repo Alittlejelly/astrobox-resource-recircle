@@ -103,13 +103,19 @@
       ]
     },
     "xmb10": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file_name": "downloads/recircle-xmb10.crpack",
-      "versionCode": 100
+      "versionCode": 101,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "1.修复设置首页列表图标过大的问题"
+        }
+      ]
     },
     "xmb10nfc": {
       "version": "1.0.1",
-      "file_name": "downloads/recircle-xmb10nfc.crpack",
+      "file_name": "downloads/recircle-xmb10.crpack",
       "versionCode": 101,
       "updatelogs": [
         {
